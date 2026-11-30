@@ -20,7 +20,7 @@
     "ci": "npm run typecheck && npm run lint && npm test && npm run build && npm run check:size"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.9",
     "@cloudflare/workers-types": "^5.20261123.1",
     "typescript": "^7.0.2",
     "vite": "^8.3.8",
